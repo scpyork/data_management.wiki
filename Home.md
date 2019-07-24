@@ -26,7 +26,7 @@ The above is just an example but illustrates some of the conventions we should i
 * a **units **file containing a table with columns: variable, unit name, conversion to SI unit value, SI unit.
 
 ## Folder name conventions
-There should be no spaces. Biggest folder names are in capitals, the next tier will have the first letters of each word capitalised, and the next tier will be in full lower case. Project folders should be titled with the year of the project, followed by an underscore and then the name of the project. If the project spans across several years, when it is finished the project folder should include the start and end year, e.g. "2016-2018_NHS_carbon_footprint". If it is an active project, only include the start year. Underscores represent spaces, dashes represent a subset. Make sure years are zero padded where necessary (e.g. April 2018 should be 2018-04, not 2018-4).
+There should be no spaces. Biggest folder names are in capitals, the next tier will have the first letters of each word capitalised, and the next tier will be in full lower case. Project folders should be titled with the year of the project, followed by an underscore and then the name of the project. If the project spans across several years, when it is finished the project folder should include the start and end year, e.g. "2016-2018_ABC_carbon_footprint". If it is an active project, only include the start year. Underscores represent spaces, dashes represent a subset. Make sure years are zero padded where necessary (e.g. April 2018 should be 2018-04, not 2018-4).
 
 ## File name conventions
 File names should start with the year-month-date, or appropriate timeframe, followed by file name.
