@@ -10,4 +10,4 @@ The following university clusters:
 and may be located at:
 `/shared/storage/sei`
 
-Windows users can also mount it on their local machine through :
+Windows users can also mount it on their local machine through : `SEI-Y\ RESEARCH\ GROUPS\ >\ SCP\ Group` 
