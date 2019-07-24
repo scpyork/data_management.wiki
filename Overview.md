@@ -1,11 +1,11 @@
 # SCP Group data management wiki
 
-The SCP filestore can be found under SEI-Y RESEARCH GROUPS > SCP Group.
+## Filestore
+The SCP filestore can be found under `SEI-Y\ RESEARCH\ GROUPS\ >\ SCP\ Group`. *note this voids the no space idea*
 
-## Folder structure
-We suggest a folder structure of:
+## General structure
 
-* PROJECTS
+* PROJECTS (SHARED FILES)
   * Archive
     * 2014-2015_Project_A
     * 2016_Project_B
@@ -20,14 +20,14 @@ We suggest a folder structure of:
 
 
 ## Metadata
-The above is just an example but illustrates some of the conventions we should implement. Each folder containing data should also contain three accompanying files:
+The above is just an example but illustrates some of the conventions we should implement. Each project/data folder should also contain three accompanying files:
 
 
-    * a **readme.md** file containing: title, description, uses, users, useful scripts, url, how to install (if relevant), dependencies (if relevant).
-    * a **metadata** file containing: the date of last update, url to download data (if available).
-    * a **units **file containing a table with columns: variable, unit name, conversion to SI unit value, SI unit.
+    - a `readme.md` file containing: title, description, uses, users, useful scripts, url, how to install (if relevant), dependencies (if relevant).
+    - a `metadata.csv` file containing: the date of last update, url to download data (if available).
+    - a `units.csv` **file containing a table with columns: variable, unit name, conversion to SI unit value, SI unit.
 
-## Folder name conventions
+## Naming Convention
 - There should be no spaces.
 
 - Dashes signify a relationship (belongs to) e.g. `trase-storage`
@@ -44,11 +44,18 @@ If the project spans across several years, when it is finished the project folde
 
 If it is an active project, only include the start year. Underscores represent spaces, dashes represent a subset. Make sure years are zero padded where necessary (e.g. April 2018 should be 2018-04, not 2018-4).
 
-## File name conventions
-File names should start with the year-month-date, or appropriate timeframe, followed by file name.
+### Temporal Data
+- File names containing dates must contain the date formatted in the `YYYY-MM-DD` format. 
+- If only part of the full date is required, the end may be omitted
+- Day and month need to be zero padded (`02` not `2`)
+
+
+## Useful scripts
+If there are any script extracts not used by a project, but which may aid future users, these may be included in a useful_scripts folder. 
 
 ## Archives
-Archive folders will be used to store old projects/versions of files that we want to keep for any reason. They can be used within project or dataset folders too.
+Archive folders will be used to store old projects/versions of files that we want to keep for any reason. 
+They can be used within project or dataset folders too.
 
 ## Text file format
 All README and documentation files should be Markdown files with the `.md` suffix. See: https://github.com/adam-p/markdown-here/wiki/Markdown-Here-Cheatsheet#lists.
