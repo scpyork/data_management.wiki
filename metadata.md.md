@@ -1,4 +1,4 @@
-# Content for the README
+# Content for the metadata file
 
 This should be in a similar format (csv)
 
