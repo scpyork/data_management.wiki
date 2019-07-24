@@ -1,7 +1,8 @@
 # SCP Group data management wiki
 
 ## Filestore
-The SCP filestore can be found under `SEI-Y\ RESEARCH\ GROUPS\ >\ SCP\ Group`. *note this voids the no space idea*
+The SCP filestore can be found under `SEI-Y\ RESEARCH\ GROUPS\ >\ SCP\ Group`. 
+\*note this voids the no space idea*
 
 ## General structure
 
