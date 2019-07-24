@@ -46,7 +46,7 @@ Archive folders will be used to store old projects/versions of files that we wan
 They can be used within project or dataset folders too.
 
 ## Text file format
-All README and documentation files should be Markdown files with the `.md` suffix. See: https://github.com/adam-p/markdown-here/wiki/Markdown-Here-Cheatsheet#lists.
+All README and documentation files should be Markdown files with the `.md` suffix. See: [here](https://github.com/adam-p/markdown-here/wiki/Markdown-Here-Cheatsheet#lists).
 
 ## Units
 If possible units must either be Système international (SI) or discipline specific units  E.g. production should be in tonnes, area in Ha and yield in tonnes per Ha. 
