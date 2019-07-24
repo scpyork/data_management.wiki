@@ -1,4 +1,4 @@
-# Welcome to the SCP Sata Management wiki!
+# Welcome to the SCP Data Management wiki!
 
 This will contain a set of pages and rules to ensure we all store any changes in an easy to access way. For an overview of all ideas please go to the overview pages from the menu on the right. A short description of each of the items are provided below. 
 
