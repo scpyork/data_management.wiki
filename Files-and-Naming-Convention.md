@@ -1,0 +1,45 @@
+
+## General structure
+
+* PROJECTS (SHARED FILES)
+  * Archive
+    * 2014-2015_Project_A
+    * 2016_Project_B
+  * 2016_Project_C
+  * 2019_Project_D
+  * 2019_Project_E
+* DATASTORE
+  * GIS
+  * FAOSTAT
+    * Agriculture
+* DATABASES
+
+
+## Metadata
+The above is just an example but illustrates some of the conventions we should implement. Each project/data folder should also contain three accompanying files:
+
+- a `readme.md` file containing: title, description, uses, users, useful scripts, url, how to install (if relevant), dependencies (if relevant).
+- a `metadata.csv` file containing: the date of last update, url to download data (if available).
+- a `units.csv` **file containing a table with columns: variable, unit name, conversion to SI unit value, SI unit.
+
+## Naming Convention
+- There should be no spaces.
+
+- Dashes signify a relationship (belongs to) e.g. `trase-storage`
+
+### Folder structure
+ - Top-level folder names are in capitals `PROJECT_NAME`
+ - Second level directories are Have the initial word capilaised `Source_data`
+ - Further nested tiers will all be in lower case `extra_files`
+
+### Project folder reference
+  Project folders should be titled with the year of the project, followed by an underscore and then the name of the project. 
+
+If the project spans across several years, when it is finished the project folder should include the start and end year, e.g. `2016-2018_ABC_carbon_footprint`. 
+
+If it is an active project, only include the start year. Underscores represent spaces, dashes represent a subset. Make sure years are zero-padded where necessary (e.g. April 2018 should be 2018-04, not 2018-4).
+
+### Temporal Data
+- File names containing dates must contain the date formatted in the `YYYY-MM-DD` format. 
+- If only part of the full date is required, the end may be omitted
+- Day and month need to be zero-padded (`02` not `2`)
