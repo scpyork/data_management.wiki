@@ -1,16 +1,16 @@
 # Welcome to the SCP Sata Management wiki!
 
-This will contain a set of pages and rules to ensure we all store any changes in an easy to access way.
+This will contain a set of pages and rules to ensure we all store any changes in an easy to access way. For an overview of all ideas please go to the overview pages from the menu on the right. A short description of each of the items are provided below. 
+
+<img src='https://imgs.xkcd.com/comics/documents_2x.png' alt='Oh God!' width=200/>
 
 ## Overview
 For information on how to use this, - see the [overview](https://github.com/scpyork/data_management/wiki/Overview) page.
 
 
-
-
 ## Additional resources
 
-### Files_and_Naming
+### Files and naming conventions
 File structure and naming conventions to be used within a project. 
 
 ### README.md
