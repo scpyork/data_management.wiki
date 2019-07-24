@@ -22,10 +22,9 @@ The SCP filestore can be found under `SEI-Y\ RESEARCH\ GROUPS\ >\ SCP\ Group`. *
 ## Metadata
 The above is just an example but illustrates some of the conventions we should implement. Each project/data folder should also contain three accompanying files:
 
-
-    - a `readme.md` file containing: title, description, uses, users, useful scripts, url, how to install (if relevant), dependencies (if relevant).
-    - a `metadata.csv` file containing: the date of last update, url to download data (if available).
-    - a `units.csv` **file containing a table with columns: variable, unit name, conversion to SI unit value, SI unit.
+- a `readme.md` file containing: title, description, uses, users, useful scripts, url, how to install (if relevant), dependencies (if relevant).
+- a `metadata.csv` file containing: the date of last update, url to download data (if available).
+- a `units.csv` **file containing a table with columns: variable, unit name, conversion to SI unit value, SI unit.
 
 ## Naming Convention
 - There should be no spaces.
