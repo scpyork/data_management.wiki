@@ -1,6 +1,6 @@
 # Welcome to the SCP Data Management wiki!
 
-This will contain a set of pages and rules to ensure we all store any changes in an easy to access way. For an overview of all ideas please go to the overview pages from the menu on the right. A short description of each of the items are provided below. 
+This will contain a set of pages and rules to ensure we all store any changes in an easy to access way. For an overview of all ideas please go to the 'overview' page from the menu on the right. A short description of each of the items are provided below. 
 
 <img src='https://imgs.xkcd.com/comics/documents_2x.png' alt='Oh God!' width=200/>
 
@@ -17,7 +17,7 @@ File structure and naming conventions to be used within a project.
 Information about what should go in the readme
 
 ### metadata.csv
-All required metadata to be supplied with each projectfolder
+All required metadata to be supplied with each project folder
 
 ### units.csv
 Conversion ratios which would aid in user comparisons with other datasets. 
