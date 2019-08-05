@@ -14,11 +14,11 @@ The SCP filestore can be found under `SEI-Y\ RESEARCH\ GROUPS\ >\ SCP\ Group`.
       * metadata.csv
       * units.csv
     * 2016_Project_B
+  * 2016_Project_C
       * DATA_YIELD
       * readme.md
       * metadata.csv
       * units.csv
-  * 2016_Project_C
   * 2019_Project_D
   * 2019_Project_E
 * DATASTORE
