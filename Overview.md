@@ -9,7 +9,15 @@ The SCP filestore can be found under `SEI-Y\ RESEARCH\ GROUPS\ >\ SCP\ Group`.
 * PROJECTS (SHARED FILES)
   * Archive
     * 2014-2015_Project_A
+      * DATA_SOY
+      * readme.md
+      * metadata.csv
+      * units.csv
     * 2016_Project_B
+      * DATA_YIELD
+      * readme.md
+      * metadata.csv
+      * units.csv
   * 2016_Project_C
   * 2019_Project_D
   * 2019_Project_E
@@ -25,7 +33,7 @@ The above is just an example but illustrates some of the conventions we should i
 
 - a `readme.md` file containing: title, description, uses, users, useful scripts, url, how to install (if relevant), dependencies (if relevant).
 - a `metadata.csv` file containing: the date of last update, url to download data (if available).
-- a `units.csv` **file containing a table with columns: variable, unit name, conversion to SI unit value, SI unit.
+- a `units.csv` file containing a table with columns: variable, unit name, conversion to SI unit value, SI unit.
 
 ## Naming Convention
 - There should be no spaces.
