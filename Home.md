@@ -10,9 +10,6 @@ For an overview see the [overview](https://github.com/scpyork/data_management/wi
 
 ## Additional resources
 
-### Files and naming conventions
-File structure and naming conventions to be used within a project. 
-
 ### README.md
 Information about what should go in the readme
 
