@@ -32,18 +32,17 @@ The above is just an example but illustrates some of the conventions we should i
 
 - Dashes signify a relationship (belongs to) e.g. `trase-storage`
 
-### Folder structure
+## Folder structure
  - Top-level folder names are in capitals `PROJECT_NAME`
  - Second level directories have the initial word capitalised `Source_data`
  - Further nested tiers will all be in lower case `extra_files`
 
-### Project folder reference
+## Project folder reference
   Project folders should be titled with the year of the project, followed by an underscore and then the name of the project. 
 
 If the project spans across several years, when it is finished the project folder should include the start and end year, e.g. `2016-2018_ABC_carbon_footprint`. 
 
 If it is an active project, only include the start year. Underscores represent spaces, dashes represent a subset. Make sure years are zero-padded where necessary (e.g. April 2018 should be 2018-04, not 2018-4).
-
 
 ## Useful scripts
 If there are any script extracts not used by a project, but which may aid future users, these may be included in a useful_scripts folder. 
