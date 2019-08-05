@@ -1,5 +1,4 @@
-The drive is mounted on 
-The following university clusters:
+The drive is mounted on the following university clusters:
 - viking
 - research0
 - research1
