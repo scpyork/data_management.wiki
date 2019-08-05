@@ -29,7 +29,7 @@ The above is just an example but illustrates some of the conventions we should i
 
 ### Folder structure
  - Top-level folder names are in capitals `PROJECT_NAME`
- - Second level directories are Have the initial word capilaised `Source_data`
+ - Second level directories have the initial word capitalised `Source_data`
  - Further nested tiers will all be in lower case `extra_files`
 
 ### Project folder reference
