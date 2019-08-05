@@ -4,11 +4,11 @@ This will contain a set of pages and rules to ensure we all store any changes in
 
 <img src='https://imgs.xkcd.com/comics/documents_2x.png' alt='Oh God!' width=200/>
 
-## [Overview](https://github.com/scpyork/data_management/wiki/Overview)
+# Contents
+### 1. How to Access
+
+### [Overview](https://github.com/scpyork/data_management/wiki/Overview)
 For an overview see the [overview](https://github.com/scpyork/data_management/wiki/Overview) page!
-
-
-## Additional resources
 
 ### readme.md
 Information about what should go in the readme
