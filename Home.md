@@ -6,17 +6,19 @@ This will contain a set of pages and rules to ensure we all store any changes in
 
 # Contents
 ### 1. Accessing the Drive
+How to access the SCP Group filestore.
 
 ### 2. [Overview](https://github.com/scpyork/data_management/wiki/Overview)
 For an overview see the [overview](https://github.com/scpyork/data_management/wiki/Overview) page!
 
 ### 3. readme.md
-Information about what should go in the readme
+Information about what should go in the readme.
 
 ### 4. metadata.csv
-All required metadata to be supplied with each project folder
+All required metadata to be supplied with each project folder.
 
 ### 5. units.csv
 Conversion ratios which would aid in user comparisons with other datasets.
 
 ### 6. Permissions
+Information on permissions.
