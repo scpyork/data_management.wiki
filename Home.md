@@ -6,7 +6,7 @@ This will contain a set of pages and rules to ensure we all store any changes in
 
 # Contents
 
-### 1. Getting started
+### 1. [Getting started](https://github.com/scpyork/data_management/wiki/1.-Getting-started)
 Description of the various SCP group storage options and uses.
 
 ### 2. [Accessing the SCP Datastore](https://github.com/scpyork/data_management/wiki/2.-Accessing-the-SCP-Datastore)
