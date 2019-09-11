@@ -9,8 +9,8 @@ This will contain a set of pages and rules to ensure we all store any changes in
 ### 1. Getting started
 Description of the various SCP group storage options and uses.
 
-### 2. Accessing the Drive
-How to access the SCP Group filestore.
+### 2. Accessing the SCP Datastore
+How to access the SCP Datastore.
 
 ### 3. [Structure and conventions](https://github.com/scpyork/data_management/wiki/2.-Structure-and-conventions)
 An overview of the repository structure, naming conventions and units.
