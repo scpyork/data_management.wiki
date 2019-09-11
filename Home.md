@@ -5,20 +5,24 @@ This will contain a set of pages and rules to ensure we all store any changes in
 <img src='https://imgs.xkcd.com/comics/documents_2x.png' alt='Oh God!' width=200/>
 
 # Contents
-### 1. Accessing the Drive
+
+### 1. Getting started
+Description of the various SCP group storage options and uses.
+
+### 2. Accessing the Drive
 How to access the SCP Group filestore.
 
-### 2. [Structure and conventions](https://github.com/scpyork/data_management/wiki/2.-Structure-and-conventions)
-For an overview of the repository structure, naming conventions and units.
+### 3. [Structure and conventions](https://github.com/scpyork/data_management/wiki/2.-Structure-and-conventions)
+An overview of the repository structure, naming conventions and units.
 
-### 3. readme.md
+### 4. readme.md
 Information about what should go in the readme.
 
-### 4. metadata.csv
+### 5. metadata.csv
 All required metadata to be supplied with each project folder.
 
-### 5. units.csv
+### 6. units.csv
 Conversion ratios which would aid in user comparisons with other datasets.
 
-### 6. Permissions
+### 7. Permissions
 Information on permissions.
