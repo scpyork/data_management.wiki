@@ -8,8 +8,8 @@ This will contain a set of pages and rules to ensure we all store any changes in
 ### 1. Accessing the Drive
 How to access the SCP Group filestore.
 
-### 2. [Overview](https://github.com/scpyork/data_management/wiki/Overview)
-For an overview see the [overview](https://github.com/scpyork/data_management/wiki/Overview) page!
+### 2. [Structure, naming conventions and units](https://github.com/scpyork/data_management/wiki/Overview)
+For an overview see the repository structure, naming conventions and units.
 
 ### 3. readme.md
 Information about what should go in the readme.
