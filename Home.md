@@ -15,14 +15,14 @@ How to access the SCP Datastore.
 ### 3. [Structure and conventions](https://github.com/scpyork/data_management/wiki/2.-Structure-and-conventions)
 An overview of the repository structure, naming conventions and units.
 
-### 4. readme.md
+### 4. [readme.md](https://github.com/scpyork/data_management/wiki/4.-readme.md)
 Information about what should go in the readme.
 
-### 5. metadata.csv
+### 5. [metadata.csv](https://github.com/scpyork/data_management/wiki/5.-metadata.csv)
 All required metadata to be supplied with each project folder.
 
-### 6. units.csv
+### 6. [units.csv](https://github.com/scpyork/data_management/wiki/6.-units.csv)
 Conversion ratios which would aid in user comparisons with other datasets.
 
-### 7. Permissions
+### 7. [Permissions](https://github.com/scpyork/data_management/wiki/7.-Permissions)
 Information on permissions.
