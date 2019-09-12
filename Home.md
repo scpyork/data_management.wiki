@@ -26,3 +26,6 @@ Conversion ratios which would aid in user comparisons with other datasets.
 
 ### 7. [Permissions](https://github.com/scpyork/data_management/wiki/7.-Permissions)
 Information on permissions.
+
+### 8. [Github](https://github.com/scpyork/data_management/wiki/8.-Github)
+Guidance on how to deploy code to the github repo.
